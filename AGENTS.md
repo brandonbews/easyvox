@@ -2,7 +2,7 @@
 
 ## Private notes
 
-- `internal/` is a gitignored clone of the private `brandonbews/easyvox-internal` repo; when it's there, `CLAUDE.local.md` loads its rules. It may be missing, and that's fine. To set it up on a computer, follow the README's "Private notes".
+- `internal/` is a gitignored clone of the private `brandonbews/easyvox-internal` repo; when it's there, `internal/scripts/install-hooks.sh` links its rules for local agents. It may be missing, and that's fine. To set it up on a computer, follow the README's "Private notes".
 
 ## Building and testing
 
